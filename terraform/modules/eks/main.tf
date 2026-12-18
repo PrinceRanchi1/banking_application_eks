@@ -31,7 +31,7 @@ module "eks" {
       max_size       = var.node_max_size
       desired_size   = var.node_desired_size
       instance_types = var.node_instance_types
-      capacity_type  = "ON_DEMAND"
+      capacity_type  = "SPOT"
 
       # Reuse the node role created by the iam module.
       create_iam_role = false
