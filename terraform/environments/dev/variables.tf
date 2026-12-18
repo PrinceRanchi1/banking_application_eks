@@ -61,7 +61,7 @@ variable "cluster_version" {
 variable "node_instance_types" {
   description = "Managed node group instance types. t3.xlarge (4 vCPU/16 GB) fits the full stack (32 app pods + Postgres/Kafka/Redis + kube-prometheus-stack + Loki + Tempo + OTel + Argo CD)."
   type        = list(string)
-  default     = ["t3.xlarge"]
+  default     = ["c7i-flex.large"]
 }
 
 variable "node_min_size" {
